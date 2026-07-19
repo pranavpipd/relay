@@ -1,0 +1,30 @@
+# Secrets / local state
+.env
+*.env.local
+backend/.env
+backend/.env.*
+!backend/.env.*.example
+backend/.connections.json
+backend/.connections*.json
+backend/.venv/
+backend/logs/
+.readai_relay_client.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.python-version
+
+# Node / Vite / TypeScript
+node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/*.tsbuildinfo
+frontend/vite.config.d.ts
+frontend/vite.config.js
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/

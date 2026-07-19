@@ -1,0 +1,56 @@
+{
+  "accounts": {
+    "dunder_mifflin": {
+      "id": "001fj00001IZjUBAA1",
+      "name": "TEST-Dunder Mifflin Paper Company",
+      "role": "hero"
+    },
+    "sabre": {
+      "id": "001fj00001IaNMcAAN",
+      "name": "TEST-Sabre Printers",
+      "role": "decoy"
+    },
+    "vance": {
+      "id": "001fj00001IZpnKAAT",
+      "name": "TEST-Vance Refrigeration",
+      "role": "decoy"
+    }
+  },
+  "contacts": {
+    "stanley_hudson": {
+      "id": "003fj0000162Q8FAAU",
+      "name": "TEST-Stanley Hudson",
+      "title": "VP Procurement",
+      "account_id": "001fj00001IZjUBAA1"
+    },
+    "david_wallace": {
+      "id": "003fj0000163lxhAAA",
+      "name": "TEST-David Wallace",
+      "title": "CFO",
+      "account_id": "001fj00001IZjUBAA1"
+    },
+    "darryl_philbin": {
+      "id": "003fj0000162GgAAAU",
+      "name": "TEST-Darryl Philbin",
+      "title": "VP Facilities",
+      "account_id": "001fj00001IZjUBAA1"
+    }
+  },
+  "opportunities": {
+    "freight_rfp": {
+      "id": "006fj00000G6GVVAA3",
+      "name": "TEST-Dunder Mifflin \u2014 Freight RFP",
+      "account_id": "001fj00001IZjUBAA1",
+      "stage": "Prospecting",
+      "amount": 340000
+    },
+    "office_supplies": {
+      "id": "006fj00000G6GaLAAV",
+      "name": "TEST-Dunder Mifflin \u2014 Office Supplies Conversion",
+      "account_id": "001fj00001IZjUBAA1",
+      "stage": "Prospecting",
+      "amount": 80000
+    }
+  },
+  "instance_url": "https://orgfarm-2e39c65614-dev-ed.develop.my.salesforce.com"
+}

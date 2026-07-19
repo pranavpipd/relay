@@ -1,0 +1,136 @@
+{
+  "id": "dunder-mifflin-freight-rfp",
+  "title": "Dunder Mifflin · Freight RFP follow-up",
+  "subtitle": "Stanley Hudson → David Wallace escalation",
+  "processed_at": "2026-05-18T14:30:00Z",
+  "duration_minutes": 22,
+  "reasoning": "Reading the transcript end-to-end. The portfolio company is Dunder Mifflin Paper Company. The Meridian-side associate is Marcus Patel. The Dunder Mifflin participant is Stanley Hudson (VP Procurement, Scranton HQ). Two non-Dunder-CRM people surface in the body of the call: Michael Scott, the Scranton branch manager, and David Wallace, newly-promoted CEO. Michael is described as the active blocker on the freight switch — Stanley says Michael keeps escalating service horror stories to retain the incumbent carrier. David Wallace is the lever Stanley is pointing us at: \"the only person Michael actually listens to\".\n\nScanning for committed dollar figures: $340K in projected annual freight savings ties to the Freight RFP opportunity (006Ro00000e4tJrIAI). Stanley explicitly says this number is the basis for any escalation conversation.\n\nDetecting deadline slips: the Freight RFP was committed to close by end of April. We are now six weeks past that. Stanley acknowledges the slip and frames it as Michael-driven, not capability-driven.\n\nDetecting senior escalations: Stanley explicitly suggests James Park (Meridian MD) call David Wallace directly to walk through the savings case. This is a textbook senior-level intervention ask — elevates the freight RFP to HIGH significance and generates a Task linked to that opportunity.\n\nThree action items emerge: (1) Schedule James Park ↔ David Wallace call by end of week. (2) Add David Wallace as a Contact under Dunder Mifflin (not yet in CRM). (3) Update Freight RFP stage to reflect MD-escalation phase, with the slip explanation in the Description.\n\nTwo email drafts: external recap to Stanley confirming what we agreed (warm-professional, ~120 words), and internal minutes-of-meeting to the Meridian team flagging the escalation (concise-internal, bulleted).",
+  "entity_map": {
+    "account": {
+      "sf_id": "001fj00001IZjUBAA1",
+      "sf_name": "TEST-Dunder Mifflin Paper Company"
+    },
+    "primary_opportunity": {
+      "sf_id": "006fj00000G6GVVAA3",
+      "sf_name": "TEST-Dunder Mifflin — Freight RFP"
+    },
+    "contacts": [
+      {
+        "transcript_name": "Stanley Hudson",
+        "sf_id": "003fj0000162Q8FAAU",
+        "sf_name": "TEST-Stanley Hudson",
+        "sf_title": "VP Procurement"
+      }
+    ],
+    "contacts_to_create": [
+      {
+        "transcript_name": "David Wallace",
+        "role_hint": "CEO"
+      }
+    ]
+  },
+  "process_response": {
+    "meeting_summary": {
+      "headline": "Freight RFP needs MD escalation — David Wallace can override Michael Scott's pushback.",
+      "bullets": [
+        {
+          "text": "Michael Scott (Scranton branch manager) is the active blocker on the freight switch — escalating service stories to retain incumbent carrier.",
+          "significance": "high"
+        },
+        {
+          "text": "$340K in committed annual savings on the Freight RFP is now six weeks past its end-of-April close date.",
+          "significance": "high"
+        },
+        {
+          "text": "Stanley suggests James Park call David Wallace (newly-promoted CEO) directly — \"the only person Michael actually listens to\".",
+          "significance": "high"
+        },
+        {
+          "text": "David Wallace is not yet in Salesforce — needs to be added before the escalation call.",
+          "significance": "medium"
+        },
+        {
+          "text": "Stanley confirmed Office Supplies Conversion is on track for September close; no Meridian action needed there.",
+          "significance": "low"
+        }
+      ]
+    },
+    "action_items": [
+      {
+        "id": "ai-1",
+        "description": "Schedule a 30-minute James Park ↔ David Wallace call before end of week. Brief James on the $340K savings case and Michael's incumbent-carrier pushback before he dials in.",
+        "significance": "high",
+        "significance_reason": "Marked HIGH because $340K in committed annual savings depends on closing the Freight RFP, which has slipped six weeks past its April close date and is now blocked entirely on a senior-to-senior conversation Stanley explicitly requested.",
+        "owner": "Meridian team",
+        "due_date_hint": "by end of week"
+      },
+      {
+        "id": "ai-2",
+        "description": "Add David Wallace as a Contact under Dunder Mifflin (role: CEO) so the escalation call has a real SF anchor and follow-ups can attach correctly.",
+        "significance": "medium",
+        "significance_reason": "Marked MEDIUM because the contact creation is a prerequisite to scheduling the escalation call — not high on its own, but blocking the high-significance task above.",
+        "owner": "Meridian team",
+        "due_date_hint": "today"
+      },
+      {
+        "id": "ai-3",
+        "description": "Update Freight RFP stage description with the slip explanation (Michael Scott blocker, MD-escalation in flight) so the next forecast review reflects the real status, not the original April commit.",
+        "significance": "medium",
+        "significance_reason": "Marked MEDIUM because the opportunity is still live but the original close date is no longer credible — forecasting will be wrong unless the Description reflects the MD-escalation state.",
+        "owner": "Meridian team",
+        "due_date_hint": "this week"
+      }
+    ],
+    "salesforce_writes": [
+      {
+        "type": "task",
+        "id": "w-1",
+        "subject": "Schedule James Park ↔ David Wallace call (Freight RFP escalation)",
+        "description": "Stanley Hudson requested James Park reach out to David Wallace directly to walk through the $340K savings case. Brief James on Michael Scott's incumbent-carrier pushback before the call. Target: this week.",
+        "priority": "High",
+        "due_date": null,
+        "owner_role": "Meridian team",
+        "opportunity_match": "Freight RFP",
+        "contact_match": "David Wallace"
+      },
+      {
+        "type": "contact_create",
+        "id": "w-2",
+        "account_id": "PENDING",
+        "account_name": "Dunder Mifflin",
+        "first_name": "David",
+        "last_name": "Wallace",
+        "role_hint": "CEO",
+        "reason": "Newly promoted from CFO. Surfaced in the transcript as the senior decision-maker Stanley wants Meridian to escalate to. Needs to exist in SF before the escalation Task can attach to a real WhoId."
+      },
+      {
+        "type": "opportunity_update",
+        "id": "w-3",
+        "opportunity_id": "006fj00000G6GVVAA3",
+        "opportunity_name": "TEST-Dunder Mifflin — Freight RFP",
+        "fields_to_update": {
+          "Description": "Six weeks past original April close. Blocked by Michael Scott (Scranton branch manager) pushing back on the new carrier. Meridian-side MD escalation in flight: James Park to call David Wallace (newly-promoted CEO) directly. $340K projected annual savings."
+        },
+        "reason": "The original close date is no longer credible. Recording the slip + escalation state so the next forecast review reflects reality, not the April commitment."
+      }
+    ],
+    "email_drafts": [
+      {
+        "id": "e-1",
+        "to": "Stanley Hudson",
+        "subject": "Following up on the Freight RFP — escalation path",
+        "body": "Stanley,\n\nThanks for the time this morning. To recap what we agreed: Meridian will arrange a 30-minute call between James Park (our MD) and David Wallace before the end of the week, walking through the $340K savings case and the operational concerns Michael has raised so far.\n\nI'll add David to our system today so the call is properly tracked, and circle back to you once we have a date locked. If anything shifts on your side — particularly if Michael's posture changes — let me know.\n\nThank you,",
+        "tone": "warm-professional",
+        "direction": "external"
+      },
+      {
+        "id": "e-2",
+        "to": "Meridian Spend Management team",
+        "subject": "Recap — Dunder Mifflin freight RFP check-in",
+        "body": "Recap of today's check-in with Dunder Mifflin:\n\n• Freight RFP is six weeks past its April close, blocked by Michael Scott (Scranton branch manager) on incumbent-carrier service concerns.\n• Stanley Hudson explicitly requested James Park call David Wallace (newly-promoted CEO) to escalate.\n• $340K projected annual savings still on the table; case unchanged.\n• David Wallace is not in our CRM — adding today.\n• Office Supplies Conversion remains on track for September close; no action needed there.\n• Next step: lock James/David call before end of week and update the opportunity record with the current state.\n\nThank you,",
+        "tone": "concise-internal",
+        "direction": "internal"
+      }
+    ]
+  }
+}

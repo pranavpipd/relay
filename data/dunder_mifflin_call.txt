@@ -1,0 +1,36 @@
+Meridian Spend Management — Follow-up: Dunder Mifflin Freight RFP
+Account: Dunder Mifflin Paper Company
+Date: May 18, 2026 · 14:00 ET · 14 min
+Attendees: Marcus Patel (Meridian Spend Management — Associate); Stanley Hudson (Dunder Mifflin — VP Procurement, Scranton HQ)
+
+[Marcus Patel]: Stanley, thanks for hopping back on. Last time we spoke you were going to walk the carrier pricing back to your operations team. Where are we on the freight RFP?
+
+[Stanley Hudson]: Honestly Marcus, we're stuck. And it's not the numbers — the numbers are fine. Three hundred forty thousand annual against the incumbent. We modeled it three different ways. It's Michael.
+
+[Marcus Patel]: Michael Scott — your Scranton branch manager?
+
+[Stanley Hudson]: Yes. Michael runs Scranton and Scranton runs about forty percent of our freight volume. He has twenty-year relationships with the incumbent carriers — his rep at the incumbent is somebody he golfs with. He won't sign off on the operational changes for the new lanes. He's been polite but every time I push, the next conversation gets pushed another two weeks.
+
+[Marcus Patel]: So this isn't a pricing problem. This is an organizational one.
+
+[Stanley Hudson]: Exactly. And I can't override him from procurement. He reports up through operations, not me. I've been trying to land the same conversation with him for six weeks and we keep dancing.
+
+[Marcus Patel]: Who can override him?
+
+[Stanley Hudson]: David Wallace. He's our CEO now — got promoted from CFO when the board reshuffled in March. David and Michael are tight, but David is the only person Michael actually listens to on a "we are doing this, full stop" basis. If James Park from your side calls David directly and walks through the savings case, David will turn around and tell Michael we're switching. That closes it.
+
+[Marcus Patel]: Got it. Couple of things on my end then. First — is David in our CRM? I don't think we've ever interacted with him.
+
+[Stanley Hudson]: Probably not, no. He came up through finance and we've kept him out of vendor conversations until now.
+
+[Marcus Patel]: Okay. I'll add him as a contact on our side today so the escalation flows cleanly. And I'll propose three time slots for a Brian-David call by end of day tomorrow, half-hour each, copy you on the outreach.
+
+[Stanley Hudson]: Good. One more thing — before the Brian-David call, I want to take one more swing at Michael myself, with the pricing letter in his face. Can you send me the signed carrier pricing letter as a PDF today? Hard numbers might break the logjam without escalation, and if it does we save Brian a call.
+
+[Marcus Patel]: Will do. Pricing letter PDF over to you today, by close of business. So to recap from my side: pricing letter to you today, add David Wallace as a contact today, and propose Brian-David call slots by end of day tomorrow. The Freight RFP stays at Prospecting until we get the David-Michael conversation done — we'll move it forward in our system once we have that.
+
+[Stanley Hudson]: Perfect. Talk in two weeks.
+
+[Marcus Patel]: Talk soon, Stanley.
+
+— END OF CALL —

@@ -1,0 +1,172 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+  body {
+    background-color: #f4f1e8;
+    color: #15140f;
+    font-family: "Plus Jakarta Sans", "Inter Tight", system-ui,
+      -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: "Fraunces", "Source Serif 4", Georgia, Cambria,
+      "Times New Roman", serif;
+    font-feature-settings: "kern", "liga", "calt", "ss01";
+    /* Fraunces with SOFT=30 (warmer, less mechanical) at default opsz */
+    font-variation-settings: "SOFT" 30;
+    letter-spacing: -0.022em;
+  }
+  /* Use lining figures for tabular UI numbers (steps, counts). */
+  .tabular-nums {
+    font-variant-numeric: tabular-nums lining-nums;
+  }
+  /* Subtle hairline frame for sectioned content. Pixel-snapped. */
+  .hairline {
+    box-shadow: inset 0 0 0 1px #d7d0bc;
+  }
+}
+
+@layer components {
+  /* Paper grain — a very faint, almost-imperceptible noise on the page
+     background. Adds depth without looking like a SaaS gradient. */
+  .bx-paper {
+    background-image:
+      radial-gradient(
+        circle at 12% 18%,
+        rgba(30, 58, 46, 0.025) 0,
+        transparent 35%
+      ),
+      radial-gradient(
+        circle at 88% 8%,
+        rgba(21, 20, 15, 0.022) 0,
+        transparent 30%
+      );
+  }
+
+  /* Eyebrow label — ALL CAPS, wide tracking, small. Used everywhere a
+     section is introduced. */
+  .bx-eyebrow {
+    font-family: "Plus Jakarta Sans", "Inter Tight", system-ui, sans-serif;
+    font-size: 10.5px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: #7a766c;
+    font-weight: 500;
+  }
+
+  /* Card surface — slightly off-bg, hairline border, no radius. */
+  .bx-card {
+    background-color: #fbfaf4;
+    border: 1px solid #d7d0bc;
+  }
+
+  /* Dark inverted panel (e.g. masthead, footer, hero accents). */
+  .bx-panel-dark {
+    background-color: #0e0d0a;
+    color: #f4f1e8;
+  }
+
+  /* Primary CTA — solid forest, white ink. */
+  .bx-btn-primary {
+    background-color: #1e3a2e;
+    color: #f4f1e8;
+    border: 1px solid #1e3a2e;
+    font-family: "Plus Jakarta Sans", "Inter Tight", system-ui, sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    font-weight: 500;
+    padding: 0.65rem 1.25rem;
+    transition: background-color 150ms ease, color 150ms ease;
+  }
+  .bx-btn-primary:hover:not(:disabled) {
+    background-color: #15140f;
+    border-color: #15140f;
+  }
+  .bx-btn-primary:disabled {
+    background-color: #d7d0bc;
+    border-color: #d7d0bc;
+    color: #7a766c;
+    cursor: not-allowed;
+  }
+
+  /* Ghost button — hairline border, ink text. */
+  .bx-btn-ghost {
+    background-color: transparent;
+    color: #15140f;
+    border: 1px solid #d7d0bc;
+    font-family: "Plus Jakarta Sans", "Inter Tight", system-ui, sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    font-weight: 500;
+    padding: 0.65rem 1.25rem;
+    transition: border-color 150ms ease, color 150ms ease;
+  }
+  .bx-btn-ghost:hover:not(:disabled) {
+    border-color: #15140f;
+  }
+
+  /* Inline link — forest, underline on hover. */
+  .bx-link {
+    color: #1e3a2e;
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: border-color 150ms ease;
+  }
+  .bx-link:hover {
+    border-bottom-color: #1e3a2e;
+  }
+
+  /* Number plate — a small dark square used for steppers and serial
+     numbers. Lining figures. */
+  .bx-plate {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.5rem;
+    height: 1.5rem;
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-size: 11px;
+    font-variant-numeric: tabular-nums lining-nums;
+  }
+}
+
+@layer utilities {
+  /* Light fade-in for streaming reasoning lines, list items appearing
+     one-by-one, etc. */
+  @keyframes bx-fade-in {
+    from {
+      opacity: 0;
+      transform: translateY(4px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  .bx-fade-in {
+    opacity: 0;
+    animation: bx-fade-in 400ms ease-out forwards;
+  }
+
+  /* Stamped serial — small inset tag for record IDs, timestamps. */
+  .bx-stamp {
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-size: 10.5px;
+    color: #7a766c;
+    letter-spacing: 0.04em;
+  }
+}

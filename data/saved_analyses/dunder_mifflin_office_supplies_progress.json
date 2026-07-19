@@ -1,0 +1,130 @@
+{
+  "id": "dunder-mifflin-office-supplies-progress",
+  "title": "Dunder Mifflin · Office Supplies Conversion",
+  "subtitle": "Weekly progress — Scranton pilot live, Stamford next",
+  "processed_at": "2026-05-15T10:15:00Z",
+  "duration_minutes": 18,
+  "reasoning": "Reading the transcript end-to-end. The portfolio company is Dunder Mifflin Paper Company. The Meridian-side associate is Marcus Patel. Two Dunder Mifflin participants are on the call: Stanley Hudson (VP Procurement, Scranton HQ) and Darryl Philbin (VP Facilities). This is a steady-state weekly check-in, not an escalation — the tone is operational, not urgent.\n\nResolving the opportunity in scope: the conversation is entirely about the Office Supplies Conversion (006Ro00000e5PtBIAU), not the Freight RFP. Stanley confirms the September close date is still credible — no deadline slip, so nothing here trips the HIGH rubric on timing alone.\n\nScanning for dollar figures: $80K projected annual savings on the office-supplies conversion, unchanged from the original commit. Because the number is steady and on-track rather than at risk, this stays MEDIUM, not HIGH.\n\nProgress signals: the preferred-vendor catalog pilot went live at the Scranton branch last week. Darryl reports adoption is clean except for a toner-SKU mapping gap — roughly forty SKUs mapped to the wrong catalog equivalents, which inflates the printed unit costs. This is a vendor-side data fix, not a blocker, so MEDIUM with a clear owner.\n\nNext rollout: Stamford branch is queued behind Scranton. Darryl wants a pilot kickoff with Andy Bernard, the Stamford facilities contact, before month-end. Scheduling task, MEDIUM.\n\nNo senior escalation, no MD invoked, no disputes. Two action items emerge: (1) send the corrected toner SKU mapping to the preferred vendor, (2) schedule the Stamford pilot kickoff. One opportunity_update to record the pilot status on the Office Supplies Conversion. Two email drafts: external recap to Stanley and Darryl, internal minutes to the Meridian team.",
+  "entity_map": {
+    "account": {
+      "sf_id": "001fj00001IZjUBAA1",
+      "sf_name": "TEST-Dunder Mifflin Paper Company"
+    },
+    "primary_opportunity": {
+      "sf_id": "006fj00000G6GaLAAV",
+      "sf_name": "TEST-Dunder Mifflin — Office Supplies Conversion"
+    },
+    "contacts": [
+      {
+        "transcript_name": "Stanley Hudson",
+        "sf_id": "003fj0000162Q8FAAU",
+        "sf_name": "TEST-Stanley Hudson",
+        "sf_title": "VP Procurement"
+      },
+      {
+        "transcript_name": "Darryl Philbin",
+        "sf_id": "003fj0000162GgAAAU",
+        "sf_name": "TEST-Darryl Philbin",
+        "sf_title": "VP Facilities"
+      }
+    ],
+    "contacts_to_create": []
+  },
+  "process_response": {
+    "meeting_summary": {
+      "headline": "Office Supplies Conversion on track for September — Scranton pilot live, one toner-SKU mapping fix outstanding.",
+      "bullets": [
+        {
+          "text": "Preferred-vendor catalog pilot went live at the Scranton branch last week; adoption is clean.",
+          "significance": "medium"
+        },
+        {
+          "text": "~40 toner SKUs mapped to wrong catalog equivalents, inflating printed unit costs — vendor-side data fix needed.",
+          "significance": "medium"
+        },
+        {
+          "text": "Stamford branch rollout queued next; Darryl wants a pilot kickoff with Andy Bernard before month-end.",
+          "significance": "medium"
+        },
+        {
+          "text": "$80K projected annual savings unchanged; September close date still credible per Stanley.",
+          "significance": "low"
+        },
+        {
+          "text": "No blockers or escalations this week — operational check-in only.",
+          "significance": "low"
+        }
+      ]
+    },
+    "action_items": [
+      {
+        "id": "ai-1",
+        "description": "Send the corrected toner-SKU mapping to the preferred office-supplies vendor so printed unit costs reflect the right catalog equivalents before the Stamford rollout.",
+        "significance": "medium",
+        "significance_reason": "Marked MEDIUM because ~40 mis-mapped toner SKUs inflate unit costs the conversion is meant to reduce — left unfixed it undercuts the $80K savings case at the Scranton pilot.",
+        "owner": "Meridian team",
+        "due_date_hint": "this week"
+      },
+      {
+        "id": "ai-2",
+        "description": "Schedule the Stamford branch pilot kickoff with Andy Bernard (Stamford facilities) before month-end, mirroring the Scranton rollout playbook.",
+        "significance": "medium",
+        "significance_reason": "Marked MEDIUM because Stamford is the next rollout site and a month-end kickoff keeps the September close on schedule; not blocking yet, but slips compound across branches.",
+        "owner": "Meridian team",
+        "due_date_hint": "before month-end"
+      }
+    ],
+    "salesforce_writes": [
+      {
+        "type": "opportunity_update",
+        "id": "w-1",
+        "opportunity_id": "006fj00000G6GaLAAV",
+        "opportunity_name": "TEST-Dunder Mifflin — Office Supplies Conversion",
+        "fields_to_update": {
+          "Description": "Scranton-branch catalog pilot live as of last week; adoption clean. Outstanding: ~40 toner SKUs mis-mapped to wrong catalog equivalents — correction going to vendor this week. Stamford branch rollout queued next, pilot kickoff with Andy Bernard before month-end. $80K projected annual savings unchanged; September close on track."
+        },
+        "reason": "Recording live pilot status and the open SKU-mapping item so the next forecast review reflects real rollout progress, not just the original commit."
+      },
+      {
+        "type": "task",
+        "id": "w-2",
+        "subject": "Send corrected toner-SKU mapping to preferred vendor",
+        "description": "Darryl flagged ~40 toner SKUs mapped to the wrong catalog equivalents at the Scranton pilot, inflating printed unit costs. Compile the corrected mapping and send to the preferred office-supplies vendor before the Stamford rollout.",
+        "priority": "Normal",
+        "due_date": null,
+        "owner_role": "Meridian team",
+        "opportunity_match": "Office Supplies Conversion",
+        "contact_match": "Darryl Philbin"
+      },
+      {
+        "type": "task",
+        "id": "w-3",
+        "subject": "Schedule Stamford branch pilot kickoff with Andy Bernard",
+        "description": "Stamford is the next office-supplies rollout site. Set up the pilot kickoff with Andy Bernard (Stamford facilities) before month-end, using the Scranton rollout playbook.",
+        "priority": "Normal",
+        "due_date": null,
+        "owner_role": "Meridian team",
+        "opportunity_match": "Office Supplies Conversion",
+        "contact_match": "Darryl Philbin"
+      }
+    ],
+    "email_drafts": [
+      {
+        "id": "e-1",
+        "to": "Stanley Hudson",
+        "subject": "Office Supplies Conversion — Scranton pilot update",
+        "body": "Stanley,\n\nThanks to you and Darryl for the time this morning. Quick recap: the preferred-vendor catalog pilot is live at Scranton and adoption looks clean. The one open item is a toner-SKU mapping gap — about forty codes pointing at the wrong catalog equivalents — which we'll get corrected with the vendor this week so the printed unit costs come down to where they should be.\n\nWe'll line up the Stamford kickoff with Andy before month-end and keep it on the same playbook. Nothing on this changes the September close or the $80K savings case — it stays on track. I'll confirm the Stamford date once it's set.\n\nThank you,",
+        "tone": "warm-professional",
+        "direction": "external"
+      },
+      {
+        "id": "e-2",
+        "to": "Meridian Spend Management team",
+        "subject": "Recap — Dunder Mifflin office supplies check-in",
+        "body": "Recap of today's check-in with Dunder Mifflin:\n\n• Office Supplies Conversion on track for September close; $80K savings unchanged.\n• Scranton catalog pilot live as of last week, adoption clean.\n• Open item: ~40 toner SKUs mis-mapped to wrong catalog equivalents — correction going to vendor this week.\n• Stamford branch rollout queued next; kickoff with Andy Bernard before month-end.\n• No blockers or escalations this week.\n• Next step: send corrected SKU mapping to vendor, then lock the Stamford kickoff date.\n\nThank you,",
+        "tone": "concise-internal",
+        "direction": "internal"
+      }
+    ]
+  }
+}

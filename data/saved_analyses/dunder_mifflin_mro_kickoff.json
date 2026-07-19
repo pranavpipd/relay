@@ -1,0 +1,135 @@
+{
+  "id": "dunder-mifflin-mro-kickoff",
+  "title": "Dunder Mifflin · MRO program kickoff",
+  "subtitle": "First-call scoping — new facilities initiative",
+  "processed_at": "2026-05-12T16:45:00Z",
+  "duration_minutes": 25,
+  "reasoning": "Reading the transcript end-to-end. The portfolio company is Dunder Mifflin Paper Company. The Meridian-side associate is Marcus Patel. This is a first scoping call, so there is no existing opportunity in scope — the point of the call is to decide whether to stand one up. The Dunder Mifflin lead is Darryl Philbin (VP Facilities). Andy Bernard, the Stamford facilities coordinator, is named as the day-to-day contact who will own the data pull on the Stamford side; he is not yet in our CRM.\n\nWhat the call is about: Darryl wants to consolidate MRO spend — maintenance, repair and operations supplies — across the Scranton, Stamford and Utica branches. Today each branch buys MRO ad hoc from local suppliers with no shared catalog and no volume leverage. Darryl's rough internal estimate is ~$120K in annual savings if Meridian brings the branches onto a single preferred-vendor program. That figure is his, not ours, so it's a scoping estimate to validate, not a committed number.\n\nDetecting deadlines: Darryl is explicit that he needs a Meridian proposal in front of him before the Q3 facilities budget locks at the end of June. That is a hard, named deadline tied to a real dollar opportunity — it crosses the HIGH threshold on its own, independent of the savings size.\n\nNo MD invoked, no dispute, no existing initiative slipping. The right structure: stand up a new Opportunity for the MRO consolidation under Dunder Mifflin, add Andy Bernard as a Contact so the Stamford data pull has an anchor, and task the team to get a discovery questionnaire to Darryl this week so the proposal lands before the budget lock.\n\nThree action items: (1) send the MRO discovery questionnaire to Darryl, (2) add Andy Bernard as a Contact, (3) draft the consolidation proposal ahead of the end-of-June budget lock. Two email drafts: external recap to Darryl with the questionnaire commitment, internal kickoff note to the Meridian team.",
+  "entity_map": {
+    "account": {
+      "sf_id": "001fj00001IZjUBAA1",
+      "sf_name": "TEST-Dunder Mifflin Paper Company"
+    },
+    "primary_opportunity": null,
+    "contacts": [
+      {
+        "transcript_name": "Darryl Philbin",
+        "sf_id": "003fj0000162GgAAAU",
+        "sf_name": "TEST-Darryl Philbin",
+        "sf_title": "VP Facilities"
+      }
+    ],
+    "contacts_to_create": [
+      {
+        "transcript_name": "Andy Bernard",
+        "role_hint": "Facilities Coordinator, Stamford"
+      }
+    ]
+  },
+  "process_response": {
+    "meeting_summary": {
+      "headline": "New MRO consolidation initiative — Darryl needs a proposal before the Q3 facilities budget locks end of June.",
+      "bullets": [
+        {
+          "text": "Darryl Philbin wants to consolidate MRO spend across Scranton, Stamford and Utica onto one preferred-vendor program.",
+          "significance": "high"
+        },
+        {
+          "text": "Hard deadline: Meridian proposal needed before the Q3 facilities budget locks end of June.",
+          "significance": "high"
+        },
+        {
+          "text": "Darryl's rough internal estimate is ~$120K annual savings — a scoping figure for Meridian to validate, not a commitment.",
+          "significance": "medium"
+        },
+        {
+          "text": "Each branch buys MRO ad hoc today with no shared catalog or volume leverage.",
+          "significance": "medium"
+        },
+        {
+          "text": "Andy Bernard (Stamford facilities) will own the Stamford-side data pull; not yet in our CRM.",
+          "significance": "medium"
+        }
+      ]
+    },
+    "action_items": [
+      {
+        "id": "ai-1",
+        "description": "Send the MRO discovery questionnaire to Darryl Philbin this week so branch-level spend data comes back in time to build the consolidation proposal.",
+        "significance": "high",
+        "significance_reason": "Marked HIGH because the proposal must land before the Q3 facilities budget locks end of June, and the questionnaire is the gating input — every day it slips compresses the analysis window against a hard deadline.",
+        "owner": "Meridian team",
+        "due_date_hint": "this week"
+      },
+      {
+        "id": "ai-2",
+        "description": "Add Andy Bernard (Stamford facilities coordinator) as a Contact under Dunder Mifflin so the Stamford data pull and follow-ups have a real CRM anchor.",
+        "significance": "medium",
+        "significance_reason": "Marked MEDIUM because Andy owns the Stamford-side data the proposal depends on; not high on its own, but a prerequisite to the high-significance questionnaire above.",
+        "owner": "Meridian team",
+        "due_date_hint": "today"
+      },
+      {
+        "id": "ai-3",
+        "description": "Draft the MRO consolidation proposal — preferred-vendor program across the three branches — validating Darryl's ~$120K savings estimate against the returned spend data.",
+        "significance": "medium",
+        "significance_reason": "Marked MEDIUM because the proposal is the deliverable that opens the initiative, but it is downstream of the questionnaire data and the end-of-June deadline is still weeks out.",
+        "owner": "Meridian team",
+        "due_date_hint": "before end of June"
+      }
+    ],
+    "salesforce_writes": [
+      {
+        "type": "opportunity_create",
+        "id": "w-1",
+        "account_id": "001fj00001IZjUBAA1",
+        "account_name": "TEST-Dunder Mifflin Paper Company",
+        "name": "TEST-Dunder Mifflin — MRO Consolidation",
+        "stage": "Prospecting",
+        "category": "MRO",
+        "initiative_type": "Spend consolidation",
+        "projected_savings": 120000,
+        "reason": "First-call scoping with Darryl Philbin (VP Facilities) to consolidate MRO spend across Scranton, Stamford and Utica onto one preferred-vendor program. Darryl's rough estimate is ~$120K annual savings, to be validated. Proposal needed before the Q3 facilities budget locks end of June."
+      },
+      {
+        "type": "contact_create",
+        "id": "w-2",
+        "account_id": "001fj00001IZjUBAA1",
+        "account_name": "TEST-Dunder Mifflin Paper Company",
+        "first_name": "Andy",
+        "last_name": "Bernard",
+        "role_hint": "Facilities Coordinator, Stamford",
+        "reason": "Named in the call as the Stamford-side owner of the MRO spend data pull. Needs to exist in SF before the discovery Task can attach to a real WhoId and follow-ups can route to him."
+      },
+      {
+        "type": "task",
+        "id": "w-3",
+        "subject": "Send MRO discovery questionnaire to Darryl Philbin",
+        "description": "Kick off the MRO consolidation scoping: send Darryl the discovery questionnaire to collect branch-level MRO spend and current local suppliers across Scranton, Stamford and Utica. Returned data feeds the consolidation proposal due before the end-of-June budget lock.",
+        "priority": "High",
+        "due_date": null,
+        "owner_role": "Meridian team",
+        "opportunity_match": "MRO Consolidation",
+        "contact_match": "Darryl Philbin"
+      }
+    ],
+    "email_drafts": [
+      {
+        "id": "e-1",
+        "to": "Darryl Philbin",
+        "subject": "MRO consolidation — next steps after today",
+        "body": "Darryl,\n\nThanks for walking me through the MRO picture this morning. To recap: the goal is to bring Scranton, Stamford and Utica onto a single preferred-vendor program instead of the ad hoc local buying each branch does today, and to have a proposal in front of you before the Q3 facilities budget locks at the end of June.\n\nI'll send a short discovery questionnaire this week to pull branch-level spend and your current suppliers — that data is what lets us validate the savings and shape the program. I'll coordinate the Stamford figures with Andy directly so it's not extra work on your side. Once the numbers are back we'll build the proposal against your timeline.\n\nThank you,",
+        "tone": "warm-professional",
+        "direction": "external"
+      },
+      {
+        "id": "e-2",
+        "to": "Meridian Spend Management team",
+        "subject": "Kickoff — Dunder Mifflin MRO consolidation",
+        "body": "Recap of today's first-call scoping with Dunder Mifflin:\n\n• Darryl Philbin (VP Facilities) wants MRO spend consolidated across Scranton, Stamford and Utica onto one preferred-vendor program.\n• No initiative exists yet — standing up a new Opportunity to track it.\n• Darryl's rough estimate: ~$120K annual savings; ours to validate, not committed.\n• Hard deadline: proposal needed before the Q3 facilities budget locks end of June.\n• Andy Bernard (Stamford facilities) owns the Stamford data pull; adding him to CRM.\n• Next step: discovery questionnaire to Darryl this week so data returns in time to build the proposal.\n\nThank you,",
+        "tone": "concise-internal",
+        "direction": "internal"
+      }
+    ]
+  }
+}
