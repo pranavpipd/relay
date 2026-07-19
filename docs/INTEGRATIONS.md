@@ -2,11 +2,13 @@
 
 **Audience for this doc:** any future Claude Code session or teammate touching the OAuth/MCP code, or the LLM provider config.
 
-Three integrations: **Claude** (Bedrock by default) is the agent that turns transcripts into structured output. **Read.ai** is the upstream source of transcripts. **Salesforce** is the downstream sink for writes. Read.ai and Salesforce both follow the same shape: **OAuth 2.1 + PKCE → persist tokens server-side → call the provider's MCP server via JSON-RPC over HTTPS with a Bearer access token.** What differs is the OAuth provider, the scopes, and the MCP-specific quirks. Claude follows a different pattern: env-driven SDK config (AWS credentials for Bedrock, or `ANTHROPIC_API_KEY` for first-party), no OAuth dance.
+Three integrations: **Claude** is the agent that turns transcripts into structured output. **Read.ai** is the upstream source of transcripts. **Salesforce** is the downstream sink for writes. Read.ai and Salesforce both follow the same shape: **OAuth 2.1 + PKCE → persist tokens server-side → call the provider's MCP server via JSON-RPC over HTTPS with a Bearer access token.** What differs is the OAuth provider, the scopes, and the MCP-specific quirks. Claude follows a different pattern: env-driven SDK config, no OAuth dance.
+
+> **⚠️ The live LLM path is Azure AI Foundry** (`backend/app/integrations/foundry.py`, env: `FOUNDRY_PROJECT_ENDPOINT` + optional `FOUNDRY_API_KEY`) — full details in **`docs/AGENTS.md`**. The Bedrock/Anthropic section below documents `backend/app/integrations/claude.py`, a dormant alternative provider kept in the repo; nothing imports it today. Read it only if you want to rewire the agents off Foundry.
 
 ---
 
-## Claude (Bedrock by default; Anthropic API as fallback)
+## Claude via Bedrock / Anthropic API (dormant alternative — see note above)
 
 ### Provider abstraction
 
@@ -82,7 +84,7 @@ Frontend consumes via `fetch` + `ReadableStream` + `TextDecoder` (EventSource is
 
 3. **Pydantic-derived JSON schemas are rejected.** Anthropic requires `additionalProperties: false` on every object, and disallows `additionalProperties: {...}` (the form Pydantic emits for `dict[str, X]`). Hand-write the schema in Python dict literals, then constrain dict fields to a fixed allow-list of keys.
 
-4. **Canned-mode fallback** is the demo safety net per `CLAUDE.md`. Pass `?canned=1` on `/api/process` or set `RELAY_MODE=canned` env to bypass Bedrock entirely and stream a synthesized reasoning script + the Dunder fixture. Frontend can't tell the difference.
+4. **Canned mode no longer exists.** `?canned=1` / `RELAY_MODE=canned` were removed when the two-agent live pipeline landed; the pre-baked saved analyses in `data/saved_analyses/` (loaded from the Dashboard) are the demo safety net now.
 
 ---
 
